@@ -61,6 +61,7 @@ body > * {
 
 main {
   flex: 1;
+  padding-bottom: calc(24px + var(--safe-bottom));
 }
 
 a {
@@ -159,10 +160,6 @@ a {
   margin-bottom: 16px;
 }
 
-.home-page footer {
-  padding: 20px 0 calc(30px + var(--safe-bottom));
-}
-
 .hero h1,
 .page-title {
   margin: 0;
@@ -246,6 +243,10 @@ section {
   transition: border-color 160ms ease;
 }
 
+.skill-group--wide {
+  grid-column: 1 / -1;
+}
+
 .skill-group:hover {
   border-color: rgba(239, 68, 68, 0.35);
 }
@@ -299,37 +300,6 @@ section {
 
 .skill-proof:hover {
   color: #ffffff;
-}
-
-.skills-coursework {
-  margin-top: 36px;
-  padding-top: 28px;
-  border-top: 1px solid var(--border);
-  text-align: center;
-}
-
-.skills-coursework h2 {
-  margin: 0 0 18px;
-  color: var(--muted);
-  font-size: 0.8rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.skills-coursework .coursework-tags {
-  justify-content: center;
-  margin: 0 auto;
-  max-width: 720px;
-  gap: 10px;
-}
-
-.skills-coursework .coursework-tags li {
-  border-color: var(--border);
-  background: rgba(255, 255, 255, 0.03);
-  color: var(--muted);
-  font-size: 0.84rem;
-  font-weight: 500;
 }
 
 .projects-grid {
@@ -641,13 +611,6 @@ section {
   flex-wrap: wrap;
   justify-content: center;
   gap: 12px;
-}
-
-footer {
-  padding: 28px 0 calc(40px + var(--safe-bottom));
-  color: var(--muted);
-  font-size: 0.9rem;
-  text-align: center;
 }
 
 @media (max-width: 900px) {
